@@ -1,4 +1,7 @@
-# Small Coins Game
+# Trunacoin
+_By Kevin van der Velden, Miika Lehtonen, Eloi Strée , Jacob Teirlinck_
+
+
 
 ## How to sort coints
 [Play list of way to sort coints ->](https://www.youtube.com/watch?v=8eXM93Wyrro&list=PLFAQMlaJo92JmDoWZ0KdhMZnDQNUNNYFl)
